@@ -116,7 +116,6 @@
     "@vitest/coverage-v8": "5.1.1",
     "autoprefixer": "^10.7.1",
     "cssnano": "^10.0.0",
-    "cssnano-preset-advanced": "^10.0.0",
     "happy-dom": "^21.0.4",
     "identity-obj-proxy": "^3.0.0",
     "jiti": "^2.7.0",
