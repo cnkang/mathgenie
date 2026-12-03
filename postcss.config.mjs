@@ -1,5 +1,5 @@
 /* Node.js PostCSS config */
-import cssnanoPresetAdvanced from 'cssnano-preset-advanced';
+import cssnanoPresetAdvanced from 'cssnano/presets/advanced';
 import purgeCSSPlugin from '@fullhuman/postcss-purgecss';
 import autoprefixer from 'autoprefixer';
 import cssnano from 'cssnano';
@@ -17,6 +17,9 @@ export default {
       : []),
     autoprefixer(),
     // Fontsource stylesheets are processed separately from their consumers.
-    cssnano({ preset: [cssnanoPresetAdvanced, { discardUnused: { fontFace: false } }] }),
+    cssnano({
+      preset: cssnanoPresetAdvanced,
+      options: { discardUnused: { fontFace: false } },
+    }),
   ],
 };
