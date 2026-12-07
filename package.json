@@ -103,7 +103,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@fullhuman/postcss-purgecss": "9.1.0",
     "@playwright/test": "^1.65.2",
     "@testing-library/dom": "^10.4.2",
