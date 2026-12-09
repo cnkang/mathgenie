@@ -25,8 +25,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/nunito-sans':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@vercel/speed-insights':
         specifier: ^2.1.1
         version: 2.1.1(react@19.3.1)
@@ -392,8 +392,8 @@ packages:
   '@fontsource-variable/baloo-2@5.3.1':
     resolution: {integrity: sha512-Hb/tOhwssg0B8uYDTqnqHDcLrOukyTsCDQJMwroGfKg55OnelriNvXiokHxwuru9HELliwkSUPwLshjLY+EosQ==}
 
-  '@fontsource-variable/nunito-sans@5.3.0':
-    resolution: {integrity: sha512-Vk1PSfckNDwgw2yGcsvJP3o/0zEW8Rp6KzbD8Ql/6iRHQshnhhAjt+cSIfAUyp5vQuSlleGHFW2LfYaaex0diw==}
+  '@fontsource-variable/nunito-sans@5.3.1':
+    resolution: {integrity: sha512-5J/sDtwpJ9AnX70ztj6ZhzG+AI6rzjrLqBjGYp/A4qxrCbJiU93+J5I6piwvrD6q/lAc9x7aRUaLtJ4hlniDag==}
 
   '@fullhuman/postcss-purgecss@9.1.0':
     resolution: {integrity: sha512-x3LtKP0P0CDrrENkcdCkMt8DsIjRd4YIT1hNdJgyCt/qTv1Ay0a8uWNWnrrwv+EAw9KBEKwbU4uumSy3BL0DyA==}
@@ -1990,7 +1990,7 @@ snapshots:
 
   '@fontsource-variable/baloo-2@5.3.1': {}
 
-  '@fontsource-variable/nunito-sans@5.3.0': {}
+  '@fontsource-variable/nunito-sans@5.3.1': {}
 
   '@fullhuman/postcss-purgecss@9.1.0(postcss@8.5.34)':
     dependencies:
