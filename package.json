@@ -121,7 +121,7 @@
     "jiti": "^2.7.0",
     "postcss": "^8.5.35",
     "terser": "^5.51.4",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "typescript-compiler-api": "npm:typescript@5.9.3",
     "vite-plugin-compression": "^0.5.1",
