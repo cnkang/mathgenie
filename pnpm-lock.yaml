@@ -22,8 +22,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/baloo-2':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/nunito-sans':
         specifier: ^5.3.1
         version: 5.3.1
@@ -389,8 +389,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/baloo-2@5.3.1':
-    resolution: {integrity: sha512-Hb/tOhwssg0B8uYDTqnqHDcLrOukyTsCDQJMwroGfKg55OnelriNvXiokHxwuru9HELliwkSUPwLshjLY+EosQ==}
+  '@fontsource-variable/baloo-2@6.0.0':
+    resolution: {integrity: sha512-3vTcB9foMkdmWN2y+18sLFV8sXT+vo0yiRoHXePj6pT38UpV3Gfu124pyO2aXt3qSnGU/htZfQpmjtTv1LDlPQ==}
 
   '@fontsource-variable/nunito-sans@5.3.1':
     resolution: {integrity: sha512-5J/sDtwpJ9AnX70ztj6ZhzG+AI6rzjrLqBjGYp/A4qxrCbJiU93+J5I6piwvrD6q/lAc9x7aRUaLtJ4hlniDag==}
@@ -1983,7 +1983,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@fontsource-variable/baloo-2@5.3.1': {}
+  '@fontsource-variable/baloo-2@6.0.0': {}
 
   '@fontsource-variable/nunito-sans@5.3.1': {}
 
